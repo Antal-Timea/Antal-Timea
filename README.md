@@ -53,15 +53,18 @@ Healthcare application for the Hungarian market.
 ### Fintech
 I started my career working on mobile banking solutions at IND, giving me an early background in security-sensitive financial applications.
 
-## 🚀 What I'm building now
+## 🚀 Independent projects
 
-### 🎁 Gifty
+### 🎁 Giftiary
 
-A modern application designed to make planning and organizing gifts easier.
+A native Android gift journal and planner, with shared wishlists and gift reservations.
 
-I'm building Gifty as a production-quality project rather than a demo, with a focus on modern mobile architecture, offline capabilities and a polished user experience.
+I lead the product lifecycle from concept and UX to architecture, implementation review, testing and production release. Built with Kotlin, Jetpack Compose, Room and Supabase, with an offline-first architecture and AI-assisted development under my direction and review.
 
-> 🚧 Currently under active development.
+- [Google Play](https://play.google.com/store/apps/details?id=app.giftiary)
+- [Product website](https://giftiary.app/)
+- [Public source code](https://github.com/Antal-Timea/giftiary-app)
+- [Professional portfolio](https://timeaantal.dev/)
 
 ### 🧪 ComposeCraft
 
